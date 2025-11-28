@@ -1,0 +1,15 @@
+[project]
+name = "file-stacker"
+version = "0.1.0"
+description = "File Stacker - A command-line tool that organizes files by grouping them based on their creation time and copying them into timestamped folders."
+readme = "readme.md"
+requires-python = ">=3.11"
+dependencies = [
+    "typer>=0.20.0",
+]
+
+[project.scripts]
+file-stacker = "main:app"
+
+[tool.uv]
+package = true
